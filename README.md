@@ -1,4 +1,4 @@
-Jump Blocker v4.0.2 — Official Final Edition 2026
+Jump Blocker v4.0.3 — Official Stable Edition 2026
 
 Hello everyone! Welcome to the official repository of Jump Blocker, our fast and lightweight Windows antivirus (Windows 10 & Windows 11 64-bit) built in Rust, C++, and Tauri by Jump Protect (Codryxel).
 
@@ -18,10 +18,10 @@ What Jump Blocker does:
 
 • Quick, Full & Custom Scans + Cleanup: scan any drive or folder and clean temporary junk files easily.
 
-How to download and use it (v4.0.2 Final Edition 2026):
+How to download and use it (v4.0.3 Stable Edition 2026):
 
 Grab the latest official release directly on GitHub or Gumroad:
-• GitHub Latest Release (Setup & Portable): https://github.com/Estebakk/JumpBlocker-Official/releases/tag/v4.0.2
+• GitHub Latest Release (Setup & Portable): https://github.com/Estebakk/JumpBlocker-Official/releases/tag/v4.0.3
 • Gumroad Official Page (Free / Pay What You Want): https://ferrante84.gumroad.com/l/jumpblocker
 
 Choose the file you prefer:
