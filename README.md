@@ -2,7 +2,7 @@ Jump Blocker v4.0.3 — Official Stable Edition 2026
 
 Hello everyone! Welcome to the official repository of Jump Blocker, our fast and lightweight Windows antivirus (Windows 10 & Windows 11 64-bit) built in Rust, C++, and Tauri by Jump Protect (Codryxel).
 
-We decided to share it 100% freeware because everyone deserves to protect their PC simply, without subscriptions, ads, or bloated software.
+I have to share it 100% freeware because everyone deserves to protect their PC simply, without subscriptions, ads, or bloated software.
 
 What Jump Blocker does:
 
