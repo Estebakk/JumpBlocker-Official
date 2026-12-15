@@ -1,4 +1,5 @@
 Jump Blocker v4.0.3 — Official Stable Edition 2026
+![GitHub Downloads (all assets, latest release)](https://img.shields.io/github/downloads/Estebakk/JumpBlocker-Official/latest/total)
 
 Hello everyone! Welcome to the official repository of Jump Blocker, our fast and lightweight Windows antivirus (Windows 10 & Windows 11 64-bit) built in Rust, C++, and Tauri by Jump Protect (Codryxel).
 
